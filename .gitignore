@@ -1,0 +1,14 @@
+# Arquivos do sistema e da IDE
+.idea/
+.gradle/
+build/
+*.iml
+local.properties
+
+# Arquivos específicos do módulo app
+app/build/
+
+# Capturas de tela
+*.png
+*.jpg
+*.jpeg
